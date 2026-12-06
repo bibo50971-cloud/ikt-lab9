@@ -1,0 +1,88 @@
+/* ИКТ, зертханалық жұмыс №9 — стильдер */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #1f2933;
+  background: #eef2f7;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0b3d91, #1f7a8c);
+  color: #ffffff;
+  padding: 48px 24px 40px;
+  text-align: center;
+}
+.hero h1 { margin: 0 0 8px; font-size: 2.4rem; letter-spacing: .5px; }
+.subtitle { margin: 0; font-size: 1.05rem; opacity: .9; }
+
+main {
+  max-width: 860px;
+  margin: -24px auto 0;
+  padding: 0 16px 32px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d9e2ec;
+  border-left: 6px solid #1f7a8c;
+  border-radius: 10px;
+  padding: 20px 28px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 14px rgba(15, 40, 80, .08);
+}
+.card h2 { margin-top: 0; color: #0b3d91; font-size: 1.45rem; }
+
+.steps li { margin-bottom: 6px; }
+.steps li::marker { color: #1f7a8c; font-weight: 700; }
+
+.fact {
+  background: #fff8e1;
+  border: 1px dashed #f0b429;
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+button {
+  background: #1f7a8c;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 22px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+button:hover { background: #0b3d91; }
+
+form { display: grid; gap: 6px; }
+label { font-weight: 600; margin-top: 6px; }
+input, textarea {
+  font: inherit;
+  padding: 9px 12px;
+  border: 1px solid #bcccdc;
+  border-radius: 6px;
+}
+input.invalid, textarea.invalid { border-color: #d64545; background: #fff5f5; }
+form button { justify-self: start; margin-top: 10px; }
+.status { margin: 6px 0 0; font-weight: 600; }
+.status.error { color: #d64545; }
+.status.ok { color: #2f8132; }
+
+.links a { color: #0b3d91; font-weight: 600; }
+.links a:hover { color: #1f7a8c; }
+
+footer {
+  text-align: center;
+  padding: 18px;
+  color: #52606d;
+  font-size: .9rem;
+  border-top: 1px solid #d9e2ec;
+}
+
+@media (max-width: 600px) {
+  .hero h1 { font-size: 1.7rem; }
+  .card { padding: 16px 18px; }
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Интернет қалай жұмыс істейді?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>Интернет қалай жұмыс істейді?</h1>
+    <p class="subtitle">URL енгізуден бастап бет экранға шыққанға дейінгі жол — ИКТ, зертханалық жұмыс №9</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Негізгі ұғымдар</h2>
+      <p>
+        Интернет — бұл бір-бірімен TCP/IP хаттамалары арқылы байланысатын миллиондаған
+        компьютерлік желілердің жаһандық жүйесі. Әр құрылғының өз <strong>IP-адресі</strong> бар,
+        ал адамға түсінікті домен аттарын IP-адрестерге <strong>DNS</strong> жүйесі түрлендіреді.
+      </p>
+      <p>
+        Веб <strong>клиент-сервер</strong> моделіне негізделген: браузер (клиент) HTTP немесе HTTPS
+        арқылы сұраныс жібереді, ал <strong>веб-сервер</strong> HTML, CSS, JavaScript файлдарын қайтарады.
+      </p>
+      <ul>
+        <li><strong>HTML</strong> — беттің құрылымы мен мазмұны;</li>
+        <li><strong>CSS</strong> — сыртқы көрінісі: түстер, қаріптер, орналасу;</li>
+        <li><strong>JavaScript</strong> — интерактивтілік пен бет ішіндегі логика.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Сұраныстың жолы: 6 қадам</h2>
+      <ol class="steps">
+        <li>Пайдаланушы браузерге URL мекенжайын енгізеді.</li>
+        <li>Браузер DNS-сервердан домен атауына сәйкес IP-адресті сұрайды.</li>
+        <li>Сервермен TCP қосылымы (және HTTPS үшін TLS «қол алысу») орнатылады.</li>
+        <li>Браузер HTTP GET сұранысын жібереді.</li>
+        <li>Веб-сервер жауап кодын (мысалы, 200 OK) және HTML құжатын қайтарады.</li>
+        <li>Браузер HTML-ді талдап, CSS пен JS-ті жүктеп, бетті экранға салады.</li>
+      </ol>
+      <p id="fact" class="fact">Түймені басып, қызықты дерек оқыңыз.</p>
+      <button id="factBtn" type="button">Келесі дерек</button>
+    </section>
+
+    <section class="card">
+      <h2>Кері байланыс</h2>
+      <form id="feedback" novalidate>
+        <label for="name">Атыңыз</label>
+        <input id="name" name="name" type="text" placeholder="Мысалы: Айгерім">
+        <label for="email">Электрондық пошта</label>
+        <input id="email" name="email" type="email" placeholder="name@example.com">
+        <label for="message">Пікіріңіз</label>
+        <textarea id="message" name="message" rows="3" placeholder="Бет туралы пікір..."></textarea>
+        <button type="submit">Жіберу</button>
+        <p id="formStatus" class="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Пайдалы сілтемелер</h2>
+      <ul class="links">
+        <li><a href="https://developer.mozilla.org/ru/docs/Learn/Getting_started_with_the_web/How_the_Web_works" target="_blank" rel="noopener">MDN: Веб қалай жұмыс істейді</a></li>
+        <li><a href="https://www.w3.org/" target="_blank" rel="noopener">W3C — веб стандарттары</a></li>
+        <li><a href="https://pages.github.com/" target="_blank" rel="noopener">GitHub Pages — тегін хостинг</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 · Орындаған: Prali Beibarys · ИКТ</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
